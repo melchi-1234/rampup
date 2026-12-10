@@ -15,7 +15,7 @@ const server = spawn("python3", ["-m", "http.server", String(SITE_PORT)], {
 const chrome = spawn(
   "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
   [
-    "--headless=new",
+    "--headless=new", "--mute-audio",
     `--remote-debugging-port=${CDP_PORT}`,
     "--disable-gpu",
     "--no-first-run",
